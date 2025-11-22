@@ -1,0 +1,40 @@
+body{
+    margin: 5px;
+    width: 100%;
+}
+.container{
+    background: black;
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.header1{
+    display: flex;
+    flex: 3;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.header{
+    display: flex;
+    font-size: 1.5rem;
+    flex: 1;
+    align-items: center;
+}
+.hamburger {
+  font-size: 1.5rem;
+  cursor: pointer;
+  align-items: center;
+  display: none;
+  
+}
+@media (min-width:768px) {
+    .header{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+    }
+    
+}
